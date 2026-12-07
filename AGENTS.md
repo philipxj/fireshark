@@ -22,7 +22,7 @@ Apps currently featured on the portfolio main page (`index.html`):
 
 1. **Goodbus** — Hong Kong bus arrival time app
 2. **SonLink: Wi-Fi TV Remote** — Focused remote for compatible TVs (has dedicated detail page at `apps/sonlink/`)
-3. **SuperMote: TV Remote Control** — Universal Wi-Fi remote for multiple compatible TV platforms and streaming devices
+3. **SuperMote: Smart TV Remote** — Universal Wi-Fi remote for multiple compatible TV platforms and streaming devices
 4. **Pon Pon Math** — Educational math game for children (App Store only — Play Store link is intentionally commented out in the HTML)
 5. **Twindle** — Daily twin-equation math puzzle for web, iOS, and Android.
 
