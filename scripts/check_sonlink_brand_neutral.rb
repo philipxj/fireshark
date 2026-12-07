@@ -36,11 +36,24 @@ public_pages = {
 }
 public_pages["TV remote guide"] = guide_path.read if guide_path.exist?
 
+brand = /\b(?:Sony|BRAVIA)\b/i
+trademark_notice = /Sony and BRAVIA are trademarks|All trademarks are the property of their respective owners/
+
 public_pages.each do |label, content|
   checked = sanitize.call(content)
-  errors << "#{label} still contains a manufacturer brand" if checked.match?(/\b(?:Sony|BRAVIA)\b/i)
+  # Manufacturer brands may appear only as factual compatibility statements,
+  # never in app names, page titles, social titles or the H1.
+  headline_parts = checked.scan(%r{<title>(.*?)</title>|<h1[^>]*>(.*?)</h1>|property="og:title" content="([^"]*)"|name="twitter:title" content="([^"]*)"|"name":\s*"([^"]*)"}m).flatten.compact
+  errors << "#{label} uses a manufacturer brand in a title, H1 or app name" if headline_parts.any? { |part| part.match?(brand) }
+  errors << "#{label} mentions a manufacturer brand without a trademark notice" if checked.match?(brand) && !checked.match?(trademark_notice)
   errors << "#{label} contains an inaccurate no-ads/no-tracking claim" if checked.match?(/\bno\s+(?:ads|tracking)\b/i)
 end
+
+if sonlink_card
+  errors << "SonLink home-page card title must not contain a manufacturer brand" if sonlink_card[%r{<h3>(.*?)</h3>}m, 1].to_s.match?(brand)
+  errors << "SonLink home-page card must say it supports Sony BRAVIA TVs only" unless sonlink_card.include?("Sony BRAVIA TVs only")
+end
+errors << "SonLink landing page must say other TV brands are not supported" unless landing.include?("Other TV brands are not supported")
 
 required_landing_copy = [
   "SonLink: Wi-Fi TV Remote",
@@ -68,4 +81,4 @@ if errors.any?
   exit 1
 end
 
-puts "Public web copy is manufacturer-neutral and privacy-accurate for SonLink review."
+puts "Public web copy keeps titles brand-neutral, states SonLink compatibility, and is privacy-accurate."
