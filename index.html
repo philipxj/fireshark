@@ -446,6 +446,11 @@
         .app-card:hover { transform: none; box-shadow: none; border-color: rgba(255,255,255,.2); }
         .app-icon { margin-left: 0; }
         .app-badge { margin-left: 0; }
+        .badge-row { display: flex; flex-wrap: wrap; gap: .4rem; margin: -0.35rem 0 1rem; }
+        .badge-row .app-badge { margin: 0; }
+        .app-badge.open-source { background: rgba(72, 199, 142, 0.13); border-color: rgba(72, 199, 142, 0.35); color: #8be3b8; }
+        .learn-more.source-link { margin-top: -0.75rem; font-size: .9rem; color: #bfc0ca; text-decoration: underline; text-underline-offset: .25em; }
+        .learn-more.source-link:hover { color: #ffffff; }
         .card-actions { margin-top: auto; padding-top: .5rem; }
         .learn-more, .platform-note { margin: 0 0 1rem; min-height: 44px; display: flex; align-items: center; }
         .learn-more { font-size: 1rem; color: #a7b5ff; }
@@ -577,10 +582,14 @@
                 <div class="app-card">
                     <img src="image/app_icon/hong_kong_weather_icon.png" alt="Hong Kong Weather Extension Icon" class="app-icon">
                     <h3>Hong Kong Weather</h3>
-                    <span class="app-badge">Browser Extension</span>
+                    <div class="badge-row">
+                        <span class="app-badge">Browser Extension</span>
+                        <span class="app-badge open-source">Open source · MIT</span>
+                    </div>
                     <p>Hong Kong weather warning browser extension with current weather, radar images, lightning location, forecasts, and toolbar badge updates.</p>
                     <div class="card-actions">
                         <a href="apps/hong-kong-weather/index.html" class="learn-more">Explore Hong Kong Weather →</a>
+                        <a href="https://github.com/philipxj/hong-kong-weather-extension" class="learn-more source-link" target="_blank" rel="noopener" aria-label="View Hong Kong Weather source code on GitHub (opens in a new tab)">View source on GitHub ↗</a>
                         <div class="download-buttons">
                         <a href="https://chromewebstore.google.com/detail/%E9%A6%99%E6%B8%AF%E5%A4%A9%E6%B0%A3%E8%AD%A6%E5%A0%B1/chmlbbhplbepjboepkcngfnmbellhfge" class="download-btn app-store" target="_blank" rel="noopener">Chrome Web Store</a>
                         <a href="https://addons.mozilla.org/zh-TW/firefox/addon/%E9%A6%99%E6%B8%AF%E5%A4%A9%E6%B0%A3%E9%A0%90%E5%A0%B1-hong-kong-weather/" class="download-btn google-play" target="_blank" rel="noopener">Firefox Add-ons</a>
