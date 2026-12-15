@@ -1,0 +1,28 @@
+name: Site checks
+
+# Public repository: GitHub-hosted runners cost no Actions minutes.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Pages parse, local links and sitemap resolve
+        run: python3 scripts/check_site.py
+      - name: SonLink and SuperMote public wording
+        run: ruby scripts/check_sonlink_brand_neutral.rb
