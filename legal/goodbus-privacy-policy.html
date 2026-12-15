@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodbus Privacy Policy 私隱政策 — Fireshark Tech</title>
+    <meta name="description" content="Privacy Policy for Goodbus, the Hong Kong bus, minibus and rail arrival-time app developed by Fireshark HK.">
+    <meta name="theme-color" content="#0d0d11">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://fireshark.tech/legal/goodbus-privacy-policy.html">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fireshark.tech/legal/goodbus-privacy-policy.html">
+    <meta property="og:title" content="Goodbus Privacy Policy 私隱政策 — Fireshark Tech">
+    <meta property="og:description" content="Privacy Policy for Goodbus, the Hong Kong bus, minibus and rail arrival-time app developed by Fireshark HK.">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0%25' stop-color='%23667eea'/><stop offset='100%25' stop-color='%23764ba2'/></linearGradient></defs><rect width='64' height='64' rx='14' fill='url(%23g)'/><text x='50%25' y='50%25' dy='.35em' text-anchor='middle' font-family='Inter, Arial, sans-serif' font-size='40' font-weight='700' fill='white'>F</text></svg>">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d11;
+            color: #e8e8ee;
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(13, 13, 17, 0.85);
+            backdrop-filter: blur(12px);
+            padding: 1rem 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .nav-container {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+        .nav-back {
+            color: #b0b0b0;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.4rem;
+        }
+        .nav-back:hover { color: #667eea; }
+        .nav-alt {
+            padding: 0.5rem 1.1rem;
+            background: rgba(255, 255, 255, 0.06);
+            color: #fff;
+            text-decoration: none;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: border-color 0.2s ease, color 0.2s ease;
+        }
+        .nav-alt:hover { border-color: rgba(74, 158, 255, 0.5); color: #6cb5ff; }
+
+        .legal {
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+        .eyebrow {
+            display: inline-block;
+            color: #4a9eff;
+            font-size: 0.78rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.4px;
+            margin-bottom: 1rem;
+            padding: 0.3rem 0.8rem;
+            background: rgba(74, 158, 255, 0.1);
+            border: 1px solid rgba(74, 158, 255, 0.25);
+            border-radius: 999px;
+        }
+        .legal h1 {
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 0.6rem;
+            background: linear-gradient(135deg, #ffffff 0%, #9bb4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .updated {
+            color: #8a8a93;
+            font-size: 0.9rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+        }
+        .lede {
+            color: #c4c4cc;
+            font-size: 1.08rem;
+            font-weight: 300;
+            margin-bottom: 2.5rem;
+            padding-bottom: 2.5rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .legal h2 {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 2.5rem 0 0.75rem;
+            letter-spacing: -0.01em;
+        }
+        .legal p {
+            color: #b8b8c0;
+            font-weight: 300;
+            margin-bottom: 1rem;
+        }
+        .legal a {
+            color: #6cb5ff;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .legal a:hover { text-decoration: underline; }
+
+        footer {
+            padding: 2.5rem 0;
+            background: #0a0a0e;
+            text-align: center;
+            color: #707078;
+            font-size: 0.85rem;
+            font-weight: 300;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        footer a {
+            color: #b0b0b0;
+            text-decoration: none;
+            margin: 0 0.6rem;
+        }
+        footer a:hover { color: #6cb5ff; }
+        .footer-links { margin-bottom: 1rem; }
+
+        .lang-switch { margin-bottom: 2rem; }
+        .lang-switch a { margin-right: 1rem; }
+        .legal ul { margin: 0 0 1rem 1.25rem; color: #b8b8c0; font-weight: 300; }
+        .legal li { margin-bottom: 0.4rem; }
+        .divider { border: 0; border-top: 1px solid rgba(255, 255, 255, 0.08); margin: 4rem 0 3rem; }
+
+        @media (max-width: 600px) {
+            .nav-container { padding: 0 1rem; }
+            .legal { padding: 7rem 1.25rem 3rem; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-back">&larr; Fireshark Tech</a>
+            <a href="privacy-policy.html" class="nav-alt">Main Privacy Policy</a>
+        </div>
+    </nav>
+
+    <main class="legal">
+        <span class="eyebrow">Legal</span>
+        <h1>Goodbus 私隱政策</h1>
+        <p class="updated">最後更新：2026 年 12 月 15 日</p>
+        <p class="lang-switch"><a href="#zh">中文</a><a href="#en">English</a></p>
+
+        <section id="zh" lang="zh-Hant-HK">
+        <p class="lede">Goodbus 是由 Fireshark HK 開發的香港巴士、小巴及鐵路到站時間應用程式。本政策說明 Goodbus 會處理哪些資料、用途，以及你可以如何控制。</p>
+
+        <h2>1. 無需帳戶</h2>
+        <p>Goodbus 不需要註冊或登入，我們不會要求你的姓名、電話號碼或電郵地址。</p>
+
+        <h2>2. 只儲存在你裝置上的資料</h2>
+        <p>收藏路線、收藏分組、搜尋記錄及設定只儲存在你的裝置上，不會上載到我們的伺服器。刪除 App 即會一併刪除這些資料。</p>
+
+        <h2>3. 位置</h2>
+        <p>位置權限是選擇性的，只會在你允許後使用，用於顯示附近車站及在地圖上顯示你的位置。位置在你的裝置上處理，我們不會把你的位置傳送到我們的伺服器。</p>
+        <p>如你已允許位置權限，我們的廣告合作夥伴 Google AdMob 可能會使用你的大概位置，以顯示較相關的廣告；我們不會把精確位置用於廣告，亦不會出售位置資料。你可隨時在裝置設定中關閉位置權限。</p>
+
+        <h2>4. 到站時間及路線資料</h2>
+        <p>為顯示到站時間，App 會向運輸署、資料一線通（data.gov.hk）及各營辦商公開的資料服務查詢你正在查看的路線及車站。路線資料會從我們的伺服器下載。這些請求與一般網絡請求一樣會包含你的 IP 地址，但不包含你的身份資料。</p>
+
+        <h2>5. 跟車</h2>
+        <p>在 iPhone 使用「跟車」即時動態時，App 會把裝置的推送通知代碼、所跟的路線及車站和結束時間傳送到我們的伺服器，用作更新鎖定畫面上的到站時間。跟車結束時，這些資料會被刪除。</p>
+
+        <h2>6. 第三方服務</h2>
+        <ul>
+            <li><strong>Google AdMob</strong>：顯示廣告。AdMob 可能會使用裝置的廣告識別碼；你可在裝置設定中重設或限制廣告識別碼。</li>
+            <li><strong>Firebase Analytics 及 Performance Monitoring</strong>：收集匿名使用統計及效能數據，用作改善 App。</li>
+            <li><strong>Firebase Crashlytics</strong>：收集當機報告，用作修正錯誤。</li>
+            <li><strong>Firebase Remote Config</strong>：下載 App 設定，例如開啟或關閉個別功能。</li>
+            <li><strong>Google 地圖</strong>：顯示地圖、街景及步行路線。</li>
+        </ul>
+        <p>以上服務由 Google 提供，詳情請參閱 <a href="https://policies.google.com/privacy">Google 私隱權政策</a>。如你選擇使用 App 內的意見表格（Google 表格），你填寫的內容會交由 Google 表格處理。</p>
+
+        <h2>7. 我們不會做的事</h2>
+        <p>我們不會出售或出租你的個人資料，亦不會把你的資料用於本政策以外的用途。</p>
+
+        <h2>8. 兒童</h2>
+        <p>Goodbus 並非以 13 歲以下兒童為對象，我們不會蓄意收集兒童的個人資料。</p>
+
+        <h2>9. 資料刪除及查詢</h2>
+        <p>刪除 App 即會刪除裝置上的所有資料。如需查詢或要求刪除與你有關的分析資料，請電郵至 <a href="mailto:hello@fireshark.tech">hello@fireshark.tech</a>。</p>
+
+        <h2>10. 政策更新</h2>
+        <p>我們可能不時更新本政策，並會在本頁更新「最後更新」日期。</p>
+        </section>
+
+        <hr class="divider">
+
+        <section id="en" lang="en">
+        <h1>Goodbus Privacy Policy</h1>
+        <p class="updated">Last updated: December 15, 2026</p>
+        <p class="lede">Goodbus is a Hong Kong bus, minibus and rail arrival-time app developed by Fireshark HK. This policy explains what information Goodbus handles, why, and how you can control it.</p>
+
+        <h2>1. No account</h2>
+        <p>Goodbus needs no sign-up or sign-in. We do not ask for your name, phone number or email address.</p>
+
+        <h2>2. Information kept on your device</h2>
+        <p>Bookmarked routes, bookmark groups, search history and settings are stored only on your device and are not uploaded to our servers. Deleting the app deletes them.</p>
+
+        <h2>3. Location</h2>
+        <p>Location permission is optional and used only after you grant it, to show nearby stops and show where you are on the map. Your location is processed on your device; we do not send it to our servers.</p>
+        <p>If you have granted location permission, our advertising partner Google AdMob may use your approximate location to show more relevant ads. We do not use precise location for advertising and we do not sell location data. You can turn location permission off at any time in your device settings.</p>
+
+        <h2>4. Arrival times and route data</h2>
+        <p>To show arrival times, the app asks the Transport Department, DATA.GOV.HK and the operators&rsquo; public data services about the routes and stops you are viewing. Route data is downloaded from our servers. Like any web request these include your IP address, but no identity information.</p>
+
+        <h2>5. Live tracking</h2>
+        <p>When you track a bus with a Live Activity on iPhone, the app sends your device&rsquo;s push-notification token, the route and stop you track and the end time to our server, so it can update the arrival times on your Lock Screen. This information is deleted when tracking ends.</p>
+
+        <h2>6. Third-party services</h2>
+        <ul>
+            <li><strong>Google AdMob</strong> shows ads. AdMob may use your device&rsquo;s advertising identifier; you can reset or limit it in your device settings.</li>
+            <li><strong>Firebase Analytics and Performance Monitoring</strong> collect anonymous usage and performance data to improve the app.</li>
+            <li><strong>Firebase Crashlytics</strong> collects crash reports so we can fix bugs.</li>
+            <li><strong>Firebase Remote Config</strong> downloads app settings, such as switching individual features on or off.</li>
+            <li><strong>Google Maps</strong> shows maps, Street View and walking directions.</li>
+        </ul>
+        <p>These services are provided by Google; see the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. If you choose to send feedback through an in-app form (Google Forms), what you enter is handled by Google Forms.</p>
+
+        <h2>7. What we do not do</h2>
+        <p>We do not sell or rent your personal information, and we do not use it for any purpose other than those described here.</p>
+
+        <h2>8. Children</h2>
+        <p>Goodbus is not directed at children under 13, and we do not knowingly collect personal information from children.</p>
+
+        <h2>9. Deletion and contact</h2>
+        <p>Deleting the app deletes all information stored on your device. For questions, or to ask us to delete analytics data about you, email <a href="mailto:hello@fireshark.tech">hello@fireshark.tech</a>.</p>
+
+        <h2>10. Changes</h2>
+        <p>We may update this policy from time to time and will update the &ldquo;Last updated&rdquo; date on this page.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../index.html">Back to Fireshark</a>
+            <a href="privacy-policy.html">Main Privacy Policy</a>
+            <a href="mailto:hello@fireshark.tech">hello@fireshark.tech</a>
+        </div>
+        <p>&copy; 2026 Fireshark Tech. All rights reserved.</p>
+    </footer>
+</body>
+</html>
