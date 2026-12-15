@@ -30,6 +30,8 @@ Apps currently featured on the portfolio main page (`index.html`):
 
 > **Public SonLink/SuperMote wording (since 2026-12-07, mirrors the App Store listings):** never put Sony, BRAVIA or other manufacturer brands in an app name, card `<h3>`, page `<title>`, `og:title`/`twitter:title`, H1 or structured-data `name` (Apple forbids brands in title/subtitle). Factual compatibility statements are allowed and expected — SonLink must say it supports **Sony BRAVIA TVs only** and that other brands are not supported; SuperMote may list its supported brands. Any page that names a brand must carry a trademark/non-affiliation notice. `scripts/check_sonlink_brand_neutral.rb` enforces this; run it before pushing.
 
+> **Site checks (CI `Site checks`, every PR and push to main):** `python3 scripts/check_site.py` (every page parses with a `<title>`, every local link/image exists, every `sitemap.xml` URL is a page here) and `ruby scripts/check_sonlink_brand_neutral.rb`. Run both before pushing.
+
 > Note: a previous "Remote for WebOS TV" card existed but was removed from the lineup.
 
 ## Conventions
